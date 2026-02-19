@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My Data Blog"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/kvrotsos
+      - icon: rss
+        href: index.html
+
+format:
+  html:
+    theme: 
+      light: soft greens
+      dark: darkly
+    css: styles.css
+    toc: true
+
+editor: visual
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  freeze: auto     # ← only re-runs when source changes
+  

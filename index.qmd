@@ -1,0 +1,28 @@
+---
+title: "My Data Visualization Blog"
+listing:
+  contents: posts
+  feed: true
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+---
+title: "My First Post"
+description: "This is my first blog post!"
+author: "Kat Vrotsos"
+date: "2026-02-18"
+categories: [data visualization, R]
+image: "thumbnail.png"          # shows on the listing page
+draft: false                    # set true to hide while working
+freeze: true
+---
+
+**Introduction**
+
+This post is for Lab 7.
